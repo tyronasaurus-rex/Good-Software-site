@@ -228,6 +228,7 @@ h1 {
   display: block;
   width: fit-content;
   margin-inline-start: calc(var(--step, 0) * 1.35em);
+  background: var(--ink);
 }
 
 .line:nth-child(2) {
@@ -595,6 +596,7 @@ em {
 }
 
 @media (forced-colors: active) {
+
   .field,
   .services-grain {
     display: none;
