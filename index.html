@@ -30,13 +30,13 @@
     <div class="hero" id="top">
       <img class="field" src="./field.svg" alt="" />
       <div class="title">
-        GOOD SOFTWARE
+        GOOD <br /> SOFTWARE
       </div>
       <div class="frame hero-copy">
         <h1>
           <span class="line">End-to-end</span>
           <span class="line">software</span>
-          <i class="line">development.</i>
+          <span class="line">development.</span>
         </h1>
       </div>
     </div>
@@ -44,23 +44,30 @@
     <div class="lower">
       <div class="frame">
         <section class="band" id="services" aria-labelledby="services-heading">
-          <h2 id="services-heading">Services</h2>
-          <ul class="services">
-            <li>
-              <h3>Design</h3>
-              <p>We design custom interfaces whether it's on web, desktop, mobile.. heck, even Tamagotchi. </p>
-            </li>
-            <li>
-              <h3>Implementation</h3>
-              <p>We build robust, safe solutions. The <i>best part is</i> that you own it: the
-                software, the source, and
-                every decision that follows.</p>
-            </li>
-            <li>
-              <h3>Hosting</h3>
-              <p>Don't worry about it. We look after deployment, uptime, and the quiet work of keeping things alive.</p>
-            </li>
-          </ul>
+          <div class="services-layout">
+            <h2 id="services-heading">Services</h2>
+            <div class="services-grain" aria-hidden="true"></div>
+            <ul class="services">
+              <li>
+                <span class="idx" aria-hidden="true">01</span>
+                <h3>Design</h3>
+                <p class="punch"><i>We design custom interfaces</i></p>
+                <p class="detail">Web, desktop, mobile, even Tamagotchi.</p>
+              </li>
+              <li>
+                <span class="idx" aria-hidden="true">02</span>
+                <h3>Implementation</h3>
+                <p class="punch"><i>The software, the source, and every decision that follows.</i></p>
+                <p class="detail">The best part is you own it.</p>
+              </li>
+              <li>
+                <span class="idx" aria-hidden="true">03</span>
+                <h3>Hosting</h3>
+                <p class="punch"><i>Don't worry about it.</i></p>
+                <p class="detail">We look after deployment, uptime, and the quiet work of keeping things alive.</p>
+              </li>
+            </ul>
+          </div>
         </section>
         <section class="band" id="contact" aria-labelledby="contact-heading">
           <h2 id="contact-heading">Get in touch</h2>
@@ -88,6 +95,8 @@
             </div>
           </form>
         </section>
+
+        <img src="./logo.svg">
       </div>
     </div>
   </main>
