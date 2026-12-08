@@ -1,4 +1,3 @@
-import './style.css';
 import { initField } from './field.js';
 
 initPageNav();
